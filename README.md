@@ -3,9 +3,7 @@
 
 <!-- ======================= TYPING ======================= -->
 <p align="center">
-  <a href="https://github.com/Nagrax">
-    <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=24&pause=1800&color=2268F7&center=true&vCenter=true&width=640&lines=AI%20%E8%B5%8B%E8%83%BD%E7%94%9F%E4%BA%A7;Building%20self-evolving%20agents%20%F0%9F%A4%96;Turning%20daily%20work%20into%20reusable%20skills%20%E2%9A%A1;Multi-agent%20systems%20for%20industrial%20safety%20%F0%9F%9B%A1%EF%B8%8F" alt="typing"/>
-  </a>
+  <a href="https://github.com/Nagrax"><img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=600&size=24&pause=1800&color=2268F7&center=true&vCenter=true&width=640&lines=AI+%E8%B5%8B%E8%83%BD%E7%94%9F%E4%BA%A7%3BBuilding+Zale%2C+an+agent+workspace%3BTurning+daily+work+into+reusable+skills" alt="AI 赋能生产 · Building Zale"/></a>
 </p>
 
 <!-- ======================= QUICK BADGES ======================= -->
@@ -16,17 +14,22 @@
   </a>
 </p>
 
----
 
-<p align="center"><a href="https://moujl.pages.dev/">个人网站与项目演示 ↗</a></p>
+---
 
 ## 👋 About me
 
 嗨，我是 **牟佳乐 (Jiale Mou)**，清华大学硕士在读 👋
 
-我相信 **AI 赋能生产**，也喜欢亲手把这句话变成每天真的在跑的系统。眼下我正全力打磨两个开源项目：**[Zale](https://github.com/Nagrax/Zale)**——一个面向数字员工的 AI Native 组织系统：围绕组织目标配置岗位、委派任务、审批与验收，让工作成果沉淀为有权限边界的知识与技能；**[SafetyMind](https://github.com/Nagrax/SafetyMind)**——面向工业安全生产的多 Agent 问答与隐患处置平台：确定性规则守底线、LLM 做理解，每一步可审计。
+我关注 AI 如何参与真实工作，正在持续打磨 **[Zale](https://github.com/Nagrax/Zale)**：一个自托管的数字员工工作台。围绕目标分配任务，在授权与预算内执行，保留交付证据，再把工作经验沉淀为可复用的知识与 Skills。
 
-这两个都是开源项目，也是我想长期做下去的事。如果你也受够了「演示惊艳、上手拉胯」的 agent——记不住上下文、攒不下经验、benchmark 注水——欢迎来**提 issue 和 PR**，一起把 Agent 做成真正的生产力工具 ⭐
+欢迎试用、提 issue 或参与 PR，一起把 Agent 做成每天能用的工具。
+
+<p align="center">
+  <a href="https://moujl.pages.dev/"><b>🌐 个人网站与项目演示</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:m2469630225@163.com"><b>📫 联系我</b></a>
+</p>
 
 <!-- ======================= TECH STACK ======================= -->
 ## 🛠️ Tech Stack
@@ -59,6 +62,8 @@
   </tr>
 </table>
 
+**为什么值得一试？**
+
 - **围绕目标协作**：人和数字员工承担岗位，目标拆成有负责人、依赖与验收条件的工作，Web、CLI 和飞书接入共享同一套业务状态。
 - **交付可追溯**：Worker 在授权与预算内执行，保留产物、测试和回执；支持审批、撤权、失败恢复与人工接管。
 - **从工作中学习**：来源可追溯的知识与岗位 Skills 按范围复用，候选技能经过评测再晋级，支持版本回滚。
@@ -79,42 +84,14 @@
 
 ---
 
-<!-- ======================= SPOTLIGHT: SAFETYMIND ======================= -->
-## 🌟 Spotlight — SafetyMind
+<!-- ======================= CONTRIBUTIONS ======================= -->
+## 🐍 Contributions
 
-<table>
-  <tr>
-    <td width="150" align="center" valign="middle">
-      <a href="https://github.com/Nagrax/SafetyMind">
-        <img src="https://raw.githubusercontent.com/Nagrax/SafetyMind/main/logo.png" width="128" height="128" alt="SafetyMind"/>
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>SafetyMind · 工业安全生产的多 Agent 问答与隐患处置平台</h3>
-      <p><b>Deterministic rules guard the bottom line; LLMs do the understanding.</b><br/>
-      一句话输入 → 意图 → 检索 → 路由 → 工单 → 全程留痕</p>
-      <p>
-        <img src="https://img.shields.io/github/languages/top/Nagrax/SafetyMind?style=flat-square&color=3776AB" alt="lang"/>
-        <img src="https://img.shields.io/badge/Vue-frontend-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="vue"/>
-        <img src="https://img.shields.io/badge/Docker-compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="docker"/>
-        <a href="https://github.com/Nagrax/SafetyMind/stargazers"><img src="https://img.shields.io/github/stars/Nagrax/SafetyMind?style=flat-square&color=5EEAD4" alt="stars"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-**为什么值得关注？**
-
-- ⚖️ **底线不交给概率** — 紧急度与置信度解耦，CRITICAL 模板先于一切澄清，建单走纯规则闸门；LLM 只做理解与表达。
-- 🧾 **可审计的处置链** — 依据哪条条款、谁授权建单、工单走到哪步、导出物什么版本，全程留痕可追责。
-- 🎯 **输得起的基准** — 自建 19 类 2,453 条意图基准开源；BGE 零训练 96.4%，输掉的 LLM 融合对照也原样公布。
-- 🚦 **自动化是挣来的** — 准入三档影子评审先行，分歧率摆出来，业务签批之前不自动建单。
-
-<p align="center">
-  <a href="https://github.com/Nagrax/SafetyMind"><b>📖 查看仓库</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Nagrax/SafetyMind/stargazers"><b>⭐ Star on GitHub</b></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake.svg"/>
+  <img width="100%" alt="Nagrax 的 GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake.svg"/>
+</picture>
 
 ---
 
