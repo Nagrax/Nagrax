@@ -8,7 +8,7 @@
 
 <!-- ======================= QUICK BADGES ======================= -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Tsinghua%20University-M.S.%20Candidate-660874?style=for-the-badge&logo=googlescholar&logoColor=white" alt="tsinghua"/>
+  <img src="https://img.shields.io/badge/Safety%20Engineering-Tsinghua%20University-660874?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Safety Engineering · Tsinghua University"/>
   <a href="mailto:m2469630225@163.com">
     <img src="https://img.shields.io/badge/Email-m2469630225%40163.com-D14836?style=for-the-badge" alt="email"/>
   </a>
@@ -19,7 +19,7 @@
 
 ## 👋 About me
 
-嗨，我是 **牟佳乐 (Jiale Mou)**，清华大学硕士在读 👋
+嗨，我是 **牟佳乐 (Jiale Mou)**，清华大学安全工程硕士在读 👋
 
 我关注 AI 如何参与真实工作，正在持续打磨 **[Zale](https://github.com/Nagrax/Zale)**：一个自托管的数字员工工作台。围绕目标分配任务，在授权与预算内执行，保留交付证据，再把工作经验沉淀为可复用的知识与 Skills。
 
@@ -31,11 +31,19 @@
   <a href="mailto:m2469630225@163.com"><b>📫 联系我</b></a>
 </p>
 
+<!-- ======================= CONTRIBUTIONS ======================= -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake.svg"/>
+  <img width="100%" alt="Nagrax 的 GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake.svg"/>
+</picture>
+
+
 <!-- ======================= TECH STACK ======================= -->
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,vue,redis,docker,linux,git,vscode&perline=8" alt="stack"/>
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,vue,nodejs,fastapi,electron,postgres,sqlite,redis,docker,linux,git,vscode&perline=8" alt="Python, TypeScript, JavaScript, React, Next.js, Vue, Node.js, FastAPI, Electron, PostgreSQL, SQLite, Redis, Docker, Linux, Git, VS Code"/>
 </p>
 
 ---
@@ -84,15 +92,5 @@
 
 ---
 
-<!-- ======================= CONTRIBUTIONS ======================= -->
-## 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake.svg"/>
-  <img width="100%" alt="Nagrax 的 GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/Nagrax/Nagrax/output/github-snake.svg"/>
-</picture>
-
----
 
 <p align="center"><sub>📫 <a href="mailto:m2469630225@163.com"><b>m2469630225@163.com</b></a> · welcome to reach out!</sub></p>
